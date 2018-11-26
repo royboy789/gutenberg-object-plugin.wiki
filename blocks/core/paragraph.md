@@ -2,7 +2,7 @@
 This is the core paragraph block.
 
 ## File Location
-[assets/js/save-filters/core-paragraph.js](/assets/js/save-filters/core-paragraph.js)
+[assets/js/save-filters/core-paragraph.js](https://github.com/royboy789/gutenberg-object-plugin/blob/master/assets/js/save-filters/core-paragraph.js)
 
 
 ## Example Output
@@ -16,6 +16,7 @@ This is the core paragraph block.
 		"backgroundColor": string,
 		"textColor": string,
 		"className": string,
+		...
 	}
 },
 ```
